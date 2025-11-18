@@ -1,0 +1,14 @@
+# Core AI
+torch
+torchvision
+numpy
+scikit-learn
+
+# Image Processing
+Pillow
+
+# Web App & Utilities
+streamlit
+pymongo
+python-dotenv
+tqdm
